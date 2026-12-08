@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Slicer temp / backups
+*.3mf.bak
+*.gcode
+*.gcode.3mf
+*.bgcode
+
+# OpenSCAD backups
+*.scad~

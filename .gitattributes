@@ -1,0 +1,4 @@
+# Git LFS for large binaries. Inert until Git LFS is installed and `git lfs install` is run.
+*.stl filter=lfs diff=lfs merge=lfs -text
+*.3mf filter=lfs diff=lfs merge=lfs -text
+*.step filter=lfs diff=lfs merge=lfs -text
