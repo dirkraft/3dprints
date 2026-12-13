@@ -30,7 +30,7 @@ Check both the file **contents** and the file **metadata**. Things that have mat
 | GPS location, camera, timestamps, device name | JPEG/HEIC/PNG EXIF | `exiftool -a -G1 FILE`, strip with `exiftool -all= FILE` (or re-save via PIL without exif) |
 | Faces, house, street, mail, screens in the background | photo content | look at every photo before committing |
 | Author, title, software, creation info | PDF metadata | `exiftool FILE` or `pdfinfo FILE` |
-| Username, account IDs, file paths, printer serial | Bambu `.3mf` (it's a zip): `3D/3dmodel.model` (`Designer`, `DesignerUserId`, `Title`), `Metadata/*.config` | `unzip -l` then inspect the XML/JSON; blank out identifying fields |
+| Username, file paths, printer serial | Bambu `.3mf` (it's a zip): `3D/3dmodel.model`, `Metadata/*.config` | `unzip -l` then inspect the XML/JSON; blank out identifying fields. **Exception:** `DesignerUserId` (the owner's Bambu/MakerWorld account ID) is OK to leave in. |
 | Exporter name or paths | STL header (first 80 bytes) | `head -c 80 FILE` |
 | Home directory paths, usernames, addresses, locations | comments in `.scad`/`.py`, READMEs | `grep -rnE '/home/\|/Users/\|C:\\\\\|@gmail\|@[a-z0-9-]+\.(com\|net\|org)' --exclude-dir=.git .` |
 
