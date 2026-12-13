@@ -1,4 +1,11 @@
-// Replacement spray face for pull-out kitchen faucet — Rev 6
+// Replacement spray face for pull-out kitchen faucet — Rev 12
+// Rev 12: Rev 11 center stream seals. Straight bore chamfer->lip 1.0 -> 1.25 (#19), aiming at spray mode.
+// Rev 11: collar OD 23.7 -> 24.0 (#15); Rev 10 printed at 23.4, so this targets ~23.7 as printed.
+// Rev 10: collar OD 23.2 -> 23.7 (#15); straight bore chamfer->lip 1.5 -> 1.0 (#19), lip sits 0.5 higher.
+// Rev 9: floor at collar 9.9 -> 10.4 (#8); rim->face held 11.9 (#9), so face at collar 2.0 -> 1.5 (#10);
+//        ridge ID 41 -> 42 (#12), OD 45 -> 45.5 (#13).
+// Rev 8: ridge height 2.0 -> 1.5 (#14); ridge was contacting the head first and holding off the other seals.
+// Rev 7: collar OD 23.6 -> 23.2; floor at wall 7.0 -> 8.0 (collar end held 9.9); threads still run to the floor.
 // Rev 6: exit flare -> 45° chamfer, 45° underside on aerator lip (both were bed-facing overhangs).
 // Rev 5: fit_offset 0.2 (whole thread +0.2 dia). Full part.
 // Rev 4: crest ID 50.0 (kills side play), root 52.0, groove follows chrome tooth + 0.15 side clearance,
@@ -17,29 +24,29 @@ female_minor_d = 49.5;   // C  original part's thread crest ID (measured)
 pitch          = 2.0;    // D  thread pitch (confirmed: RH 2.0 ring threads on)
 flank_lower    = 30;     //    groove flank angles from horizontal (see thread_groove)
 flank_upper    = 40;
-thread_len     = 7.0;    //    threads run from rim top to the floor at the wall
+thread_len     = 8.0;    //    threads run from rim top to the floor at the wall
 root_d         = 52.0;   //    female thread root dia (clears chrome male OD 51.4)
 crest_d        = 50.0;   //    female thread crest ID (original part 49.5; this sets side play)
 fit_offset     = 0.20;   //    grows the whole thread (crest, root, tooth) on diameter, profile unchanged.
                          //    Rev 4 ring at 0 was just barely too snug.
 ax_clear       = 0.15;   //    side (axial) clearance per flank vs the chrome tooth
 
-floor_at_wall  = 7.0;    // F  rim top -> inside floor, next to wall
-floor_at_collar= 9.9;    //    rim top -> inside floor, next to collar (M 12 - W 2.1)
-face_thick     = 2.0;    //    face shell thickness
+floor_at_wall  = 8.0;    // F  rim top -> inside floor, next to wall
+floor_at_collar= 10.4;    //    rim top -> inside floor, next to collar (M 12 - W 2.1)
+face_thick     = 1.5;    //    face thickness at collar; flat face sits at rim -(floor_at_collar + face_thick) = 11.9
 edge_height    = 9.0;    //    rim top -> outside face at the outer edge (dome only)
 flat_face      = true;   //    true = flat outside face (prints without supports)
                          //    false = original dome (needs supports under the face)
 
-ridge_id       = 41.0;   // G  inner sealing ridge
-ridge_od       = 45.0;
-ridge_h        = 2.0;
+ridge_id       = 42.0;   // G  inner sealing ridge
+ridge_od       = 45.5;
+ridge_h        = 1.5;
 
-collar_od      = 23.6;   // K
+collar_od      = 24.0;   // K  (Rev 10 modeled 23.7 printed 23.4; +0.3 to compensate)
 bore_d         = 21.2;   // L = P
 collar_above   = 2.1;    // W  collar top above rim top
 chamfer        = 1.0;    //    45° chamfer on bore side of collar top
-lip_depth      = 1.5;    //    straight bore between chamfer and lip
+lip_depth      = 1.25;    //    straight bore between chamfer and lip
 lip_in         = 0.5;    //    lip sticks into bore by
 lip_h          = 2.0;    //    lip height
 flare_r        = 1.5;    //    exit 45° chamfer size (Rev 6: was an R2 flare, unprintable face-down)
