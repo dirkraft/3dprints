@@ -35,10 +35,10 @@ kept here.
 - **Rev 2:** cord tie points (external eyelet on the tube, recessed bar in the cap). Eyelet stuck out too far.
 - **Rev 3:** flush window and bar on the tube, smooth cap. This is the printed version.
 
-## Print settings
+## Print settings that worked
 
-Suggested (actual slicer settings not recorded): 0.2 mm layers, 3 walls, no supports. Body open end up with
-a 5 mm brim, cap flat top down (the STL is already oriented).
+H2D, 0.4 nozzle, **0.20mm Standard**, **Generic PLA**, textured PEI plate. 2 walls, 15% infill, no supports,
+auto brim, seam random. Body and cap on one plate. The full record is `print/fidget-sheet-tube.3mf`.
 
 ## Cord
 
