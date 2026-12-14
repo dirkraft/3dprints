@@ -1,6 +1,6 @@
 # Aquarium stand clips
 
-**Status:** done.
+**Status:** done. Printed two clips and two mirrored.
 **Material:** not recorded
 
 ## Goal
@@ -22,6 +22,9 @@ source, so `src/` is empty.
 ## Files
 
 - `out/aquarium-clip.stl`: Tinkercad export of one clip.
+- `out/aquarium-clip-mirrored.stl`: the same clip mirrored (generated from the export).
+
+Print two of each, four clips in all.
 
 ## Print settings that worked
 
