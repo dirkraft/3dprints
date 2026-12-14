@@ -6,6 +6,7 @@ Printer: Bambu Lab H2D (0.4 nozzles). Slicer: Bambu Studio.
 
 | Project | Status | Description |
 |---|---|---|
+| [dish-rack-stilts](dish-rack-stilts/) | Done | Risers that lift a dish rack over a high sink lip |
 | [faucet-spray-face](faucet-spray-face/) | Parked. Rev 11 is the keeper; spray mode leaks | Replacement spray face for a pull-out kitchen faucet wand |
 | [fidget-sheet-tube](fidget-sheet-tube/) | Done | Screw-cap tube with tethered cap for a printed fidget sheet |
 
