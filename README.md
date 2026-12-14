@@ -11,6 +11,7 @@ Printer: Bambu Lab H2D (0.4 nozzles). Slicer: Bambu Studio.
 | [dish-rack-stilts](dish-rack-stilts/) | Risers that lift a dish rack over a high sink lip |
 | [faucet-spray-face](faucet-spray-face/) | Replacement spray face for a pull-out kitchen faucet wand |
 | [fidget-sheet-tube](fidget-sheet-tube/) | Screw-cap tube with tethered cap for a printed fidget sheet |
+| [springy-kitty-canister](springy-kitty-canister/) | Screw-cap canister with a two-color cat lid for a flexi kitty |
 
 ## Layout
 
