@@ -4,13 +4,13 @@ Printer: Bambu Lab H2D (0.4 nozzles). Slicer: Bambu Studio.
 
 ## Projects
 
-| Project | Status | Description |
-|---|---|---|
-| [aquarium-stand-clips](aquarium-stand-clips/) | Done | Stand attachment that keeps the tank from sliding off |
-| [cup-holder-riser](cup-holder-riser/) | Done | Spacer for deep cup wells in a car |
-| [dish-rack-stilts](dish-rack-stilts/) | Done | Risers that lift a dish rack over a high sink lip |
-| [faucet-spray-face](faucet-spray-face/) | Parked. Rev 11 is the keeper; spray mode leaks | Replacement spray face for a pull-out kitchen faucet wand |
-| [fidget-sheet-tube](fidget-sheet-tube/) | Done | Screw-cap tube with tethered cap for a printed fidget sheet |
+| Project | Description |
+|---|---|
+| [aquarium-stand-clips](aquarium-stand-clips/) | Stand attachment that keeps the tank from sliding off |
+| [cup-holder-riser](cup-holder-riser/) | Spacer for deep cup wells in a car |
+| [dish-rack-stilts](dish-rack-stilts/) | Risers that lift a dish rack over a high sink lip |
+| [faucet-spray-face](faucet-spray-face/) | Replacement spray face for a pull-out kitchen faucet wand |
+| [fidget-sheet-tube](fidget-sheet-tube/) | Screw-cap tube with tethered cap for a printed fidget sheet |
 
 ## Layout
 
